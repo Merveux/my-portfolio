@@ -503,7 +503,9 @@ button {
 }
 
 .contact-links {
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: -0.75rem 0 1.5rem;
+  scroll-margin-top: 8rem;
 }
 
 .contact-card {
@@ -653,7 +655,6 @@ button {
   .contact-grid,
   .timeline-item,
   .education-grid,
-  .contact-links,
   .form-row {
     grid-template-columns: 1fr;
   }
@@ -692,6 +693,10 @@ button {
 }
 
 @media (max-width: 720px) {
+  .contact-links {
+    scroll-margin-top: 12rem;
+  }
+
   .topbar {
     border-radius: 1.5rem;
     padding: 1rem;

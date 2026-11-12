@@ -333,7 +333,7 @@ export default function App() {
           <a href="#experience">{copy.nav[1]}</a>
           <a href="#skills">{copy.nav[2]}</a>
           <a href="#education">{copy.nav[3]}</a>
-          <a href="#contact">{copy.nav[4]}</a>
+          <a href="#contact-details">{copy.nav[4]}</a>
         </nav>
 
         <div className="toolbar">
@@ -368,7 +368,7 @@ export default function App() {
             <p className="hero-text">{copy.hero.intro}</p>
 
             <div className="hero-actions">
-              <a className="button button-primary" href="#contact">
+              <a className="button button-primary" href="#contact-details">
                 {copy.hero.ctaPrimary}
               </a>
               <a className="button button-secondary" href="#experience">
@@ -492,26 +492,26 @@ export default function App() {
             <h2>{copy.contact.title}</h2>
           </div>
 
+          <div className="contact-links" id="contact-details">
+            {contactLinks.map((link, index) => (
+              <a
+                className="contact-card reveal"
+                href={link.href}
+                key={link.label}
+                style={{ animationDelay: `${index * 0.08}s` }}
+              >
+                <span>{link.label}</span>
+                <strong>{link.value}</strong>
+              </a>
+            ))}
+          </div>
+
           <div className="contact-grid">
             <div className="contact-column">
               <article className="panel reveal contact-intro">
                 <p>{copy.contact.p1}</p>
                 <p>{copy.contact.p2}</p>
               </article>
-
-              <div className="contact-links">
-                {contactLinks.map((link, index) => (
-                  <a
-                    className="contact-card reveal"
-                    href={link.href}
-                    key={link.label}
-                    style={{ animationDelay: `${index * 0.08}s` }}
-                  >
-                    <span>{link.label}</span>
-                    <strong>{link.value}</strong>
-                  </a>
-                ))}
-              </div>
             </div>
 
             <form className="contact-form panel reveal reveal-delay" onSubmit={handleSubmit}>
