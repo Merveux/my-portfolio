@@ -144,77 +144,6 @@ const translations = {
     theme: { light: 'Jour', dark: 'Nuit' },
     language: 'Langue',
   },
-  rw: {
-    nav: ['Ibyanjye', 'Ubunararibonye', 'Ubumenyi', 'Amashuri', 'Ubutumwa'],
-    hero: {
-      eyebrow: 'Inzobere muri Backend',
-      intro:
-        'Nubaka sisiteme za backend zizewe, API zisobanutse, n ibisubizo bishingiye ku makuru, nshyize imbere imiterere myiza, umuvuduko, n ubwumvikane.',
-      ctaPrimary: 'Tuvugane',
-      ctaSecondary: 'Reba ubunararibonye',
-      visitLabel: 'Abasuye',
-      badgeRole: 'Teaching Assistant muri IEE',
-      metaLocation: 'Kigali, Rwanda',
-      metaLanguages: 'Icyongereza, Igifaransa, Ikinyarwanda',
-    },
-    about: {
-      eyebrow: 'Ibyanjye',
-      title: 'Nshyira imbaraga ku sisiteme zizewe no ku musaruro ufite akamaro.',
-      p1:
-        'Ndi umwubatsi wa backend ufite uburambe mu gufasha gahunda z uburezi no kubaka urufatiro rw ikoranabuhanga ukoresheje ibikoresho bya web bigezweho.',
-      p2:
-        'Amasomo ya PCM yanyubatsemo gutekereza gusesengura, naho akazi ko kwigisha kanongeramo kuvugana neza, gutegura neza, no gukora mu buryo buhoraho.',
-      stats: ['Akazi nakoze', 'Ibikoresho n ubumenyi', 'Indimi mvuga'],
-    },
-    experience: {
-      eyebrow: 'Ubunararibonye',
-      title: 'Urugendo rw akazi',
-      role: 'Teaching Assistant',
-      company: 'Inspire, Educate and Empower (IEE)',
-      summary:
-        'Nafashije muri Teaching Assistantship Project uterwa inkunga na Mastercard, mfasha abanyeshuri binyuze mu kuyobora amasomo no kubakurikirana mu myigire.',
-    },
-    skills: {
-      eyebrow: 'Ubumenyi',
-      title: 'Ibikoresho byanjye bya tekiniki n akazi',
-    },
-    education: {
-      eyebrow: 'Amashuri',
-      title: 'Urufatiro rw amasomo',
-      items: [
-        'Impamyabumenyi y amashuri yisumbuye mu Physics, Chemistry, Mathematics (PCM)',
-        'Ordinary Level',
-        'Amashuri abanza',
-      ],
-    },
-    contact: {
-      eyebrow: 'Ubutumwa',
-      title: 'Niteguye gukorana n abantu bafite imishinga myiza n amahirwe mashya.',
-      p1:
-        'Niba ukeneye engineer ukora neza, ukunda kode isukuye kandi wizewe mu gutanga ibisubizo, twavugana.',
-      p2:
-        'Ohereza ubutumwa burimo umushinga wawe, umwanya ushaka, cyangwa igitekerezo cyo gukorana. Nzagusubiza kuri email.',
-      labels: { email: 'Email', phone: 'Telefone' },
-      form: {
-        name: 'Amazina',
-        email: 'Email',
-        subject: 'Ingingo',
-        message: 'Ubutumwa',
-        namePlaceholder: 'Andika amazina yawe',
-        emailPlaceholder: 'we@example.com',
-        subjectPlaceholder: 'Ubutumwa ku mushinga',
-        messagePlaceholder: 'Mbwira iby umushinga wawe, akazi, cyangwa igitekerezo cyawe.',
-        helper: 'Ifishi ifungura email yawe ubutumwa bwamaze kuzuzwa.',
-        submit: 'Ohereza ubutumwa',
-      },
-    },
-    footer: {
-      rights: 'Uburenganzira bwose burabitswe.',
-      note: 'Yakozwe nka portfolio igezweho kandi itanga isura nziza.',
-    },
-    theme: { light: 'Ku manywa', dark: 'Nijoro' },
-    language: 'Ururimi',
-  },
 }
 
 const skills = [
@@ -240,7 +169,6 @@ const educationSchools = [
 const languages = [
   { code: 'en', label: 'EN' },
   { code: 'fr', label: 'FR' },
-  { code: 'rw', label: 'RW' },
 ]
 
 export default function App() {
